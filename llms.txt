@@ -1,6 +1,6 @@
 # Kamangar Muse Skills
 
-> An honest, hand-audited selection of Muse agent skills by Kamangar: 2 audited and adopted, 10 unaudited candidates (label kept), 4 rejected with reasons. Audit dated 26-27 December 2026. Source catalog: aicodedecode/awesome-muse-skills (MIT), a community project, not official Meta. This repo is a selection/audit, not a copy.
+> An honest, hand-audited selection of Muse agent skills by Kamangar: 2 audited and merged, a ranked Top 10 from a 25-candidate audit (none installed or tested; adopt = text ready to adapt), 2 unaudited candidates (label kept), 12 rejected with reasons. Audits dated 26-27 December 2026. The source catalog has no trading skill and no Persian skill. Source catalog: aicodedecode/awesome-muse-skills (MIT), a community project, not official Meta. This repo is a selection/audit, not a copy.
 
 ## Docs
 
