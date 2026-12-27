@@ -2,6 +2,13 @@
 
 All notable changes to this repo are documented here. Dates are Gregorian.
 
+## 2026-12-27 — Second audit: Top 10 ranked
+
+- 25 candidates read in full and ranked (Top 10 table in both READMEs and audit docs); none installed or tested — *adopt* means text ready to adapt.
+- 8 newly rejected with reasons; 2 candidates remain explicitly unaudited.
+- Noted the catalog gap: no trading skill and no Persian skill in the source catalog; next skills here will be the owner's own (trading risk / anti-overtrading, Persian Telegram templates).
+- READMEs gained a "Start by task" path.
+
 ## 2026-12-27 — Repo packaging standard applied
 
 - English `README.md` became the primary README; the complete Persian README moved to `README.fa.md` (content preserved, unaudited labels kept).
