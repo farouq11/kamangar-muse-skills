@@ -1,0 +1,13 @@
+# Kamangar Muse Skills
+
+> An honest, hand-audited selection of Muse agent skills by Kamangar: 2 audited and adopted, 10 unaudited candidates (label kept), 4 rejected with reasons. Audit dated 26-27 December 2026. Source catalog: aicodedecode/awesome-muse-skills (MIT), a community project, not official Meta. This repo is a selection/audit, not a copy.
+
+## Docs
+
+- [README (English)](https://github.com/farouq11/kamangar-muse-skills/blob/main/README.md)
+- [README (Persian)](https://github.com/farouq11/kamangar-muse-skills/blob/main/README.fa.md)
+- [Audit (English)](https://github.com/farouq11/kamangar-muse-skills/blob/main/docs/AUDIT.md)
+- [Audit (Persian)](https://github.com/farouq11/kamangar-muse-skills/blob/main/docs/AUDIT.fa.md)
+- [Changelog](https://github.com/farouq11/kamangar-muse-skills/blob/main/CHANGELOG.md)
+- [Contributing](https://github.com/farouq11/kamangar-muse-skills/blob/main/CONTRIBUTING.md)
+- [Security](https://github.com/farouq11/kamangar-muse-skills/blob/main/SECURITY.md)

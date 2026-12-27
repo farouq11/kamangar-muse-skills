@@ -1,0 +1,29 @@
+name: Skill suggestion / پیشنهاد مهارت
+description: Suggest a skill for audit, or report a problem with a listed skill
+title: "[skill] "
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name and original SKILL.md link
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do? / چه کار می‌کند؟
+    validations:
+      required: true
+  - type: dropdown
+    id: read
+    attributes:
+      label: Did you read it in full? / کامل خوانده‌ای؟
+      options:
+        - "Yes, in full"
+        - "No, description only (unaudited)"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (external calls, accounts, telemetry, license) — no secrets

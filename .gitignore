@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*secret*
+id_rsa*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local artifacts
+__pycache__/
+node_modules/
+*.log
