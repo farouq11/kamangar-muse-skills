@@ -1,0 +1,31 @@
+{
+  "_readme": "No secrets here. Tokens live in env vars / token_file / Muse Secure Vault (vault_credential). Copy to config.json and edit.",
+  "version": 1,
+  "long_poll_timeout": 25,
+  "message_limit": 4096,
+  "outbox_poll_interval": 0.3,
+  "telegram_chat_id": null,
+  "bale_chat_id": null,
+  "platforms": {
+    "telegram": {
+      "enabled": true,
+      "base_url": "https://api.telegram.org/bot{token}",
+      "token_env": "TELEGRAM_BOT_TOKEN",
+      "token_file": null,
+      "vault_credential": null,
+      "proxy_env": "TELEGRAM_PROXY_URL",
+      "proxy_url": null,
+      "pairing": null
+    },
+    "bale": {
+      "enabled": true,
+      "base_url": "https://tapi.bale.ai/bot{token}",
+      "token_env": "BALE_BOT_TOKEN",
+      "token_file": null,
+      "vault_credential": null,
+      "proxy_env": "BALE_PROXY_URL",
+      "proxy_url": null,
+      "pairing": null
+    }
+  }
+}
