@@ -1,0 +1,35 @@
+[Unit]
+Description=Telegram + Bale unified bot bridge
+Documentation=file:/opt/telegram-bale-bridge/README.fa.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Change to the deployment user and directory on your VPS.
+User=bridge
+Group=bridge
+WorkingDirectory=/opt/telegram-bale-bridge
+# Optional: put TELEGRAM_BOT_TOKEN / BALE_BOT_TOKEN (and TELEGRAM_PROXY_URL if
+# needed) in this root-owned 0600 file, OR use token_file/vault_credential in
+# config.json. Never put tokens on the command line.
+EnvironmentFile=-/etc/telegram-bale-bridge.env
+ExecStart=/usr/bin/env python3 /opt/telegram-bale-bridge/bridge.py
+Restart=on-failure
+RestartSec=3
+# Exit 75 = /restart requested -> relaunch. Exit 78 = config/credential
+# problem -> stop, do not loop.
+RestartForceExitStatus=75
+RestartPreventExitStatus=78
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/telegram-bale-bridge
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
