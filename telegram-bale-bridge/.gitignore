@@ -1,0 +1,12 @@
+config.json
+state.json
+agent_state.json
+inbox.jsonl
+outbox.jsonl
+bridge.log
+bridge.pid
+stopped.flag
+*.lock
+.*.tmp
+__pycache__/
+*.pyc
